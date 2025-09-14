@@ -1,0 +1,49 @@
+name: news_app
+description: Clean architecture Flutter news app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  logger: ^2.5.0
+
+  # Core
+  dio: ^5.5.0+1
+  retrofit: ^4.1.0
+  json_annotation: ^4.9.0
+  equatable: ^2.0.5
+
+  # State management & DI
+  flutter_bloc: ^8.1.6
+  get_it: ^7.7.0
+  injectable: ^2.4.1
+  shared_preferences: ^2.3.2
+
+  # Localization
+  intl: ^0.19.0
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.12
+  retrofit_generator: ^9.1.2
+  injectable_generator: ^2.6.1
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/
+
+flutter_intl:
+  enabled: true
